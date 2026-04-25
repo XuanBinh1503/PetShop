@@ -1,0 +1,249 @@
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\PetShop.dll.config
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\PetShop.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\PetShop.pdb
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\csc.exe
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\csc.exe.config
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\csc.rsp
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\csi.exe
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\csi.exe.config
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\csi.rsp
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.AppContext.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Console.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.IO.Compression.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Net.Http.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Net.Sockets.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.ValueTuple.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Xml.XPath.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\vbc.exe
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\vbc.exe.config
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\vbc.rsp
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\VBCSCompiler.exe
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\Antlr3.Runtime.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\EntityFramework.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\EntityFramework.SqlServer.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\Newtonsoft.Json.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\System.Web.Helpers.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\System.Web.Mvc.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\System.Web.Optimization.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\System.Web.Razor.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\System.Web.WebPages.Deployment.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\System.Web.WebPages.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\System.Web.WebPages.Razor.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\WebGrease.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\EntityFramework.xml
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\EntityFramework.SqlServer.xml
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\System.Web.Helpers.xml
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\System.Web.Mvc.xml
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\System.Web.Optimization.xml
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\System.Web.Razor.xml
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\System.Web.WebPages.xml
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\System.Web.WebPages.Deployment.xml
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\System.Web.WebPages.Razor.xml
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\Newtonsoft.Json.xml
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\Antlr3.Runtime.pdb
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\obj\Debug\PetShop.csproj.AssemblyReference.cache
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\obj\Debug\PetShop.csproj.CoreCompileInputs.cache
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\obj\Debug\PetShop.csproj.CopyComplete
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\obj\Debug\PetShop.dll
+C:\Users\Duyen\Downloads\bm\PetShop\PetShop\obj\Debug\PetShop.pdb
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\PetShop.dll.config
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\PetShop.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\PetShop.pdb
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\csc.exe
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\csc.exe.config
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\csc.rsp
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\csi.exe
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\csi.exe.config
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\csi.rsp
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.CodeAnalysis.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.CSharp.Core.targets
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.Managed.Core.targets
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.VisualBasic.Core.targets
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.Win32.Primitives.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.AppContext.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Collections.Immutable.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Console.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Diagnostics.StackTrace.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Globalization.Calendars.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.IO.Compression.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.IO.Compression.ZipFile.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.IO.FileSystem.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.IO.FileSystem.Primitives.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Net.Http.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Net.Sockets.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Reflection.Metadata.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Security.Cryptography.Encoding.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Security.Cryptography.Primitives.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Text.Encoding.CodePages.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Threading.Tasks.Extensions.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.ValueTuple.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Xml.ReaderWriter.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Xml.XmlDocument.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Xml.XPath.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Xml.XPath.XDocument.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\vbc.exe
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\vbc.exe.config
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\vbc.rsp
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\VBCSCompiler.exe
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\roslyn\VBCSCompiler.exe.config
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\Antlr3.Runtime.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\EntityFramework.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\EntityFramework.SqlServer.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\Microsoft.Web.Infrastructure.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\Newtonsoft.Json.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\System.Web.Helpers.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\System.Web.Mvc.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\System.Web.Optimization.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\System.Web.Razor.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\System.Web.WebPages.Deployment.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\System.Web.WebPages.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\System.Web.WebPages.Razor.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\WebGrease.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\EntityFramework.xml
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\EntityFramework.SqlServer.xml
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\System.Web.Helpers.xml
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\System.Web.Mvc.xml
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\System.Web.Optimization.xml
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\System.Web.Razor.xml
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\System.Web.WebPages.xml
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\System.Web.WebPages.Deployment.xml
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\System.Web.WebPages.Razor.xml
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\Newtonsoft.Json.xml
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\Antlr3.Runtime.pdb
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\obj\Debug\PetShop.csproj.AssemblyReference.cache
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\obj\Debug\PetShop.csproj.CoreCompileInputs.cache
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\obj\Debug\PetShop.csproj.Up2Date
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\obj\Debug\PetShop.dll
+C:\Users\nguye\Downloads\PetShop (1)\PetShop\PetShop\obj\Debug\PetShop.pdb
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\PetShop.dll.config
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\PetShop.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\PetShop.pdb
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\csc.exe
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\csc.exe.config
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\csc.rsp
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\csi.exe
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\csi.exe.config
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\csi.rsp
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.Build.Tasks.CodeAnalysis.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.CodeAnalysis.CSharp.Scripting.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.CodeAnalysis.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.CodeAnalysis.Scripting.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.CodeAnalysis.VisualBasic.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.CSharp.Core.targets
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.DiaSymReader.Native.amd64.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.DiaSymReader.Native.x86.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.Managed.Core.targets
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.VisualBasic.Core.targets
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\Microsoft.Win32.Primitives.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.AppContext.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Collections.Immutable.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Console.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Diagnostics.DiagnosticSource.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Diagnostics.FileVersionInfo.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Diagnostics.StackTrace.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Globalization.Calendars.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.IO.Compression.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.IO.Compression.ZipFile.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.IO.FileSystem.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.IO.FileSystem.Primitives.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Net.Http.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Net.Sockets.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Reflection.Metadata.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Runtime.InteropServices.RuntimeInformation.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Security.Cryptography.Algorithms.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Security.Cryptography.Encoding.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Security.Cryptography.Primitives.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Security.Cryptography.X509Certificates.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Text.Encoding.CodePages.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Threading.Tasks.Extensions.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.ValueTuple.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Xml.ReaderWriter.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Xml.XmlDocument.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Xml.XPath.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\System.Xml.XPath.XDocument.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\vbc.exe
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\vbc.exe.config
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\vbc.rsp
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\VBCSCompiler.exe
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\roslyn\VBCSCompiler.exe.config
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\Antlr3.Runtime.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\EntityFramework.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\EntityFramework.SqlServer.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\Microsoft.Web.Infrastructure.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\Newtonsoft.Json.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\System.Web.Helpers.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\System.Web.Mvc.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\System.Web.Optimization.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\System.Web.Razor.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\System.Web.WebPages.Deployment.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\System.Web.WebPages.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\System.Web.WebPages.Razor.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\WebGrease.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\EntityFramework.xml
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\EntityFramework.SqlServer.xml
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\System.Web.Helpers.xml
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\System.Web.Mvc.xml
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\System.Web.Optimization.xml
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\System.Web.Razor.xml
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\System.Web.WebPages.xml
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\System.Web.WebPages.Deployment.xml
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\System.Web.WebPages.Razor.xml
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\Newtonsoft.Json.xml
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\Antlr3.Runtime.pdb
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\bin\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.xml
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\obj\Debug\PetShop.csproj.AssemblyReference.cache
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\obj\Debug\PetShop.csproj.CoreCompileInputs.cache
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\obj\Debug\PetShop.csproj.Up2Date
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\obj\Debug\PetShop.dll
+D:\DoAn\LTW\PetShop (1)\PetShop (1)\PetShop\PetShop\obj\Debug\PetShop.pdb
